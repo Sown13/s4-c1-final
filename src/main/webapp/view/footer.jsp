@@ -12,7 +12,7 @@
         </div>
       </div>
       <div class="footer-col-2">
-        <img src="images/c02team2.png">
+        <img src="images/fpt-team4.png">
         <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.</p>
       </div>
       <div class="footer-col-3">

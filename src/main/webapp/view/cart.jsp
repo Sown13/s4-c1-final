@@ -24,6 +24,14 @@
 <!------------------------------ cart items details------------------------------>
 
 <div class="small-container cart-page">
+    <%
+        String message = request.getParameter("message");
+        if (message != null) {
+    %>
+    <p style="color:green; text-align:center;"><%= message %></p>
+    <%
+        }
+    %>
     <table>
         <tr>
             <th>Product</th>
@@ -63,8 +71,15 @@
                 <td id="total">$0</td>
             </tr>
             <tr>
-                <td colspan="2"><a style="color: white; padding: 10px 20px; background-color: #ff523b; border-radius: 5px" href="">Pay</a></td>
+                <td colspan="2">
+                    <form action="${pageContext.request.contextPath}/pay" method="post" onsubmit="return confirmPay()" style="margin: 0;">
+                        <button type="submit" style="color: white; padding: 10px 20px; background-color: #ff523b; border: none; border-radius: 5px; cursor: pointer;">
+                            Pay
+                        </button>
+                    </form>
+                </td>
             </tr>
+
         </table>
     </div>
 </div>
@@ -105,6 +120,12 @@
         document.getElementById('subtotal').innerHTML = "$" + subtotal.toFixed(2);
         document.getElementById('tax').textContent = "$" + tax.toFixed(2);
         document.getElementById('total').textContent = "$" + total.toFixed(2);
+    }
+</script>
+
+<script>
+    function confirmPay() {
+        return confirm("Are you sure to pay?");
     }
 </script>
 

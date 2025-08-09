@@ -18,7 +18,10 @@ public class Cart {
         this.created_at = created_at;
     }
 
-    public Cart(Products product, int quantity) {}
+    public Cart(Products product, int quantity) {
+        this.product = product;
+        this.quantity = quantity;
+    }
     public Products getProduct() {
         return product;
     }

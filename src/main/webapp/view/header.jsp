@@ -29,7 +29,7 @@
     <div class="container">
         <div class="navbar" style="padding: 5px;">
             <div class="logo">
-                <a href="home" style="position: relative; top: 5px"><img src="images/c02team2.png" width="120px"></a>
+                <a href="home" style="position: relative; top: 5px"><img src="images/fpt-team4.png" width="120px"></a>
             </div>
             <nav style="">
                 <ul id="MenuItems">

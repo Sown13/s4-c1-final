@@ -57,12 +57,12 @@
                         <p>Stock: ${product.getQuantity_in_stock()}</p>
                         <input type="number" value="1" min="1">
 <%--                        <a href="cart.jsp" class="btn">Add to Cart</a>--%>
-                        <form action="/add-to-cart" method="post">
+                        <form action="${pageContext.request.contextPath}/add-to-cart" method="post">
                             <input type="hidden" name="product_id" value="${product.product_id}">
-                            <p>Stock: ${product.getQuantity_in_stock()}</p>
-                            <input type="number" name="quantity" value="1" min="1" max="${product.getQuantity_in_stock()}">
+                            <input type="number" name="quantity" value="1" min="1" max="${product.quantity_in_stock}">
                             <button type="submit" class="btn">Add to Cart</button>
                         </form>
+
                         <h3>Product Description <i class="fa fa-indent" ></i></h3>
                         <br>
                         <p>${product.description}</p>
